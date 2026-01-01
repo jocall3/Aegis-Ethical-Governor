@@ -1,0 +1,7 @@
+{
+  "name": "Aegis Ethical Governor",
+  "description": "A high-stakes financial governance platform providing real-time AI oversight, programmable policy enforcement, and immutable audit trails for autonomous agentic systems.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
